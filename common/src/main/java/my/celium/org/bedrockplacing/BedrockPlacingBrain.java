@@ -1,5 +1,8 @@
 package my.celium.org.bedrockplacing;
 
+import my.celium.org.bedrockplacing.compat.Compat;
+import net.minecraft.sounds.SoundEvent;
+
 import java.util.Optional;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -268,8 +271,10 @@ public final class BedrockPlacingBrain {
         if (!player.hasInfiniteMaterials()) {
             stack.shrink(1);
         }
-        level.playSound(null, t.candidate(), toPlace.getSoundType().getPlaceSound(),
-                SoundSource.BLOCKS, 1.0F, 0.8F);
+        SoundEvent placeSound = Compat.placeSound(level, toPlace);
+        if (placeSound != null) {
+            level.playSound(null, t.candidate(), placeSound, SoundSource.BLOCKS, 1.0F, 0.8F);
+        }
         // No server-side swing: the clicking client already predicted its own
         // arm swing when right-clicking, and other viewers see the new block.
         player.awardStat(Stats.ITEM_USED.get(stack.getItem()));
