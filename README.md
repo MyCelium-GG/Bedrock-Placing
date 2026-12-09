@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/bedrock-placing"><img src="https://img.shields.io/curseforge/dt/1736631?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/bedrock-placing/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.3-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.3"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/bedrock-placing/files"><img src="https://img.shields.io/badge/Minecraft-26.1%20--%2026.4-62B47A?style=flat-square" alt="Minecraft 26.1 to 26.4"></a>
   <img src="https://img.shields.io/badge/loaders-Fabric%2C%20Forge%2C%20NeoForge-1E88E5?style=flat-square" alt="Fabric, Forge, NeoForge">
   <img src="https://img.shields.io/badge/side-server%20only-8E44AD?style=flat-square" alt="Server only">
   <img src="https://img.shields.io/badge/Java-25-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 25">
@@ -21,7 +21,7 @@
 
 ![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/behavior.svg)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/behavior-box.svg" alt="Right-click the air (nothing targeted) with any block in hand while standing on a block: one block is placed on the anchor's side you face. The anchor is the solid block under your feet — or one cell behind under your feet if you already walked past the edge and are falling — so forward-bridging just works while walking. Same-layer lock: The assist only ever extends the layer you stand on. The lay" width="100%">
+<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/main/docs/img/banners/behavior-box.svg" alt="Right-click the air (nothing targeted) with any block in hand while standing on a block: one block is placed on the anchor's side you face. The anchor is the solid block under your feet — or one cell behind under your feet if you already walked past the edge and are falling — so forward-bridging just works while walking. Same-layer lock: The assist only ever extends the layer you stand on. The lay" width="100%">
 
 ![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/anonymous-stats.svg)
 
