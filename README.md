@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/header.svg" alt="BedrockPlacing" width="100%">
-</p>
+![BedrockPlacing](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/bedrock-placing"><img src="https://img.shields.io/curseforge/dt/1736631?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,22 +11,72 @@
   <a href="https://github.com/MyCelium-GG/Bedrock-Placing/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Bedrock-Placing?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/c02bdb861f2d/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/bedrockplacing/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/about-the-mod.svg)
+![A long cobblestone bridge built straight out over open ground](docs/img/page/bridge.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/about.svg" alt="BedrockPlacing Stand on a block, look straight ahead and right-click the air: the block is placed on the side of the floor you stand on, in the direction you face — just like Bedrock (Education) placing. A white outline previews exactly which cell will be filled, and holding right-click bridges fast without vanilla's sluggish repeat delay." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![Behavior](https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/behavior.svg)
+In Bedrock Edition you build a bridge by simply looking ahead and placing blocks. In Java you have to sneak to the edge and aim at the side of the block below you. This mod brings the Bedrock way to Java.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/main/docs/img/banners/behavior-box.svg" alt="Right-click the air (nothing targeted) with any block in hand while standing on a block: one block is placed on the anchor's side you face. The anchor is the solid block under your feet — or one cell behind under your feet if you already walked past the edge and are falling — so forward-bridging just works while walking. Same-layer lock: The assist only ever extends the layer you stand on. The lay" width="100%">
+Stand on a block, look straight ahead and right-click the air. The new block lands next to the floor you stand on, in the direction you're facing.
 
-![Anonymous stats](https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/anonymous-stats.svg)
+![See it before you place it](docs/img/page/h-see-it-before-you-place-it.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/anonymous-stats-box.svg" alt="Bedrock Placing sends anonymous stats (how many blocks get bridged, with which blocks, the settings, and errors in its own code) to its FastStats project through Mycel. It follows Mycel's choice exactly: the one-time screen in your own game, shareStats / shareErrors in config/mycel.json on servers." width="100%">
+A white outline shows exactly where the next block goes, so you never have to guess.
 
-![Configuration](https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/configuration.svg)
+![The white outline previews the next block next to the floor](docs/img/page/preview.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/configuration-table.svg" alt="Configuration table: enabled, true, Master switch (also toggleable live via Mycel.setEnabled).; sneakDisables, true, Hold sneak to skip the assist and right-click air normally.; requireSupport, true, Anchor must have a sturdy side face in your direction.; reach, 4.5, Maximum eye-to-target distance in blocks (2-6).; preview, true, Show the white placement outline (client side).; repeatTicks, 2, Client ticks between ass" width="100%">
+![Fast bridging](docs/img/page/h-fast-bridging.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Bedrock-Placing/854c7f159617/docs/img/banners/configuration-box.svg" alt="Reload live with /mycel reload bedrockplacing. A config screen is available from the mod list on Forge and NeoForge." width="100%">
+Hold right-click and walk. Blocks follow quickly, without the slow repeat delay of the normal game. The height is locked to the floor you started on, so jumping or falling doesn't leave a block hanging in the wrong row.
+
+Want to place normally for a moment? Sneak, and the mod stays out of the way. Reach, speed, preview and the sneak rule are all settings.
+
+![On servers](docs/img/page/h-on-servers.png)
+
+The server checks every placement, so it stays fair. Players without the mod can still join and place blocks the normal way.
+
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put BedrockPlacing and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, install it there and in your own game. Players without it can still join.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/bedrockplacing.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set bedrockplacing`.
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Master switch. Set it to `false` and right-clicking the air behaves like vanilla again. |
+| `sneakDisables` | `true` | Hold sneak to skip the assist and right-click the air normally (handy for items that do something on air-click). |
+| `requireSupport` | `true` | The block under you must have a sturdy side face in the direction you face. Turn it off to also extend from slabs, fences, and other partial blocks. |
+| `reach` | `4.5` | Maximum distance in blocks from your eyes to the target cell, from 2 to 6. |
+| `preview` | `true` | Show the white outline on the cell the next click would fill. Client side. |
+| `repeatTicks` | `2` | Client ticks between placements while you hold right-click, from 1 to 4. Vanilla uses 4; lower is faster. |
+
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
+
+BedrockPlacing can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. On servers it is on unless the owner sets `shareStats` and `shareErrors` to `false` in `config/mycel.json`. Nothing is sent on the very first start. [What is sent](https://wiki.mycelium-gg.org/privacy#stats-bedrockplacing)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/bedrockplacing/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/auto-block-refiller"><img src="docs/img/page/b-autoblockrefiller.png" alt="AutoBlockRefiller" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/item-highlighter-mod"><img src="docs/img/page/b-itemhighlighter.png" alt="ItemHighlighter" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup"><img src="docs/img/page/b-instantxp.png" alt="InstantXP" height="45"></a>
+</p>
