@@ -6,6 +6,12 @@ BedrockPlacing is versioned semantically (`MAJOR.MINOR.PATCH`).
 It runs on Minecraft 26.4 (Fabric only for now), 26.3, 26.2 and 26.1 (Fabric + Forge + NeoForge, Java 25) and requires
 [Mycel](https://github.com/MyCelium-GG/MyCel-Lib) (`my.celium.org`).
 
+## [1.3.4] - 2026-12-18
+
+### Changed
+- NeoForge and Forge: also for Minecraft 26.4.1.
+- Requires Mycel 1.9.2 or newer.
+
 ## [1.3.3] - 2026-12-17
 
 ### Changed
